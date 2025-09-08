@@ -1,0 +1,84 @@
+# =========================
+#   .NET / C# build
+# =========================
+**/bin/
+**/obj/
+**/out/
+
+# Visual Studio (Windows)
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+.idea/
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+*.sln.iml
+
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Logs & temp
+*.log
+logs/
+*.tmp
+*.temp
+
+# =========================
+#   Azurite (local storage)
+# =========================
+azurite_data/
+azurite_log/
+
+# =========================
+#   Env / secrets
+# =========================
+.env
+**/.env
+**/.env.*
+!.env.example
+
+# =========================
+#   OS junk
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+#   Test artifacts
+# =========================
+TestResult*/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+.coverage/
+.coverage/*
+
+# =========================
+#   Docker (opcionales)
+# =========================
+*.pid
+*.tar
+docker-compose.override.yml
+
+# =========================
+#   Node (por si usas utilidades)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
