@@ -1,0 +1,35 @@
+# Archivos de build
+**/bin/
+**/obj/
+**/*.dll
+**/*.pdb
+**/*.deps.json
+**/*.runtimeconfig.json
+
+# Archivos de Azurite locales
+azurite_data/
+azurite_log/
+__azurite_db_*.json
+__blobstorage__/
+__queuestorage__/
+
+# Archivos de configuración local
+.env
+*.env.local
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Git
+.git/
+.gitignore
+
+# Archivos de IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Archivos de logs
+*.log

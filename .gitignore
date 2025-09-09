@@ -41,6 +41,23 @@ logs/
 azurite_data/
 azurite_log/
 
+# Azurite database files
+__azurite_db_*.json
+__azurite_db_blob__.json
+__azurite_db_blob_extent__.json
+__azurite_db_queue__.json
+__azurite_db_queue_extent__.json
+__azurite_db_table__.json
+__azurite_db_table_extent__.json
+
+# Azurite storage directories
+__blobstorage__/
+__queuestorage__/
+__tablestorage__/
+
+# Azurite config files
+AzuriteConfig
+
 # =========================
 #   Env / secrets
 # =========================
