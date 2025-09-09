@@ -100,7 +100,7 @@ npm --version
 ### 1️⃣ **Clonar el Repositorio**
 
 ```bash
-git clone <url-del-repositorio>
+git clone <https://github.com/mkserna/mini-procesador-mensajes.git>
 cd mini-processor
 ```
 
@@ -410,3 +410,4 @@ dotnet run
 Con estas instrucciones, deberías poder ejecutar el sistema completo sin problemas. Si encuentras algún issue, revisa la sección de [Solución de Problemas](#-solución-de-problemas) o consulta los logs de cada componente.
 
 **¡Buena suerte con tu prueba técnica!** 🚀
+
